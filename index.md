@@ -22,7 +22,7 @@ styles:
 hideDownloadButtons: true
 ---
 
-# Cloud Commander v19.25.1
+# Cloud Commander v19.25.2
 
 ### [Main][MainURL] [Blog][BlogURL] [Demo][DemoURL] [Deploy](#deploy)
 
@@ -55,7 +55,7 @@ hideDownloadButtons: true
 - Server works on **Windows**, **Linux**, **Mac OS** and **Android** (with help of [Termux][TERMUX]).
 - Can be used local or remotely.
 - Adapts to screen size.
-- **3 built-in editors** with support of **syntax highlighting**: [Dword][DWORD], [Edward][EDWARD] [Deepword][DEEPWORD] and [Qword][QWORD].
+- **4 built-in editors** with support of **syntax highlighting**: [Dword][DWORD], [Edward][EDWARD], [Deepword][DEEPWORD] and [Qword][QWORD].
 - [Console](https://github.com/cloudcmd/console "Console") with support of the default OS command line.
 - Written in **JavaScript/Node.js**.
 - Built-in archives pack: **zip** and **tar.gz**.
@@ -102,7 +102,7 @@ Cloud Commander supports the following command-line parameters:
 | `--show-config`              | show config values
 | `--show-dot-files`           | show dot files
 | `--show-file-name`           | show file name in view and edit
-| `--editor`                   | set editor: "dword", "edward" or "deepword"
+| `--editor`                   | set editor: "dword", "edward", "deepword" or "qword"
 | `--packer`                   | set packer: "tar" or "zip"
 | `--root`                     | set root directory
 | `--prefix`                   | set url prefix
@@ -421,7 +421,7 @@ Here's a description of all options:
     "username": "root", // username for authentication
     "password": "toor", // password hash for authentication
     "algo": "sha512WithRSAEncryption", // cryptographic algorithm
-    "editor": "edward", // default, could be "dword" or "edward"
+    "editor": "edward", // default, could be "dword", "deepword" or "qword"
     "packer": "tar", // default, could be "tar" or "zip"
     "diff": true, // when save - send patch, not whole file
     "zip": true, // zip text before send / unzip before save
@@ -1150,6 +1150,7 @@ There are a lot of ways to be involved in `Cloud Commander` development:
 
 ## Version history
 
+- *2026.12.10*, **[v19.25.2](//github.com/coderaiser/cloudcmd/releases/tag/v19.25.2)**
 - *2026.12.02*, **[v19.25.1](//github.com/coderaiser/cloudcmd/releases/tag/v19.25.1)**
 - *2026.12.02*, **[v19.25.0](//github.com/coderaiser/cloudcmd/releases/tag/v19.25.0)**
 - *2026.11.26*, **[v19.24.6](//github.com/coderaiser/cloudcmd/releases/tag/v19.24.6)**
